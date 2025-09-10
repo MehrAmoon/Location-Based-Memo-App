@@ -1,0 +1,93 @@
+<resources>
+    <string name="app_name">SAP Codelab</string>
+    <string name="action_show_all">Show All</string>
+    <string name="action_show_open">Show Open</string>
+    <string name="memo_title">Title</string>
+    <string name="new_memo">New Memo</string>
+    <string name="memo_text">Text</string>
+    <string name="action_save">Save</string>
+    <string name="memo_title_empty_error">Please provide a title for this memo</string>
+    <string name="memo_text_empty_error">Please provide a memo description</string>
+
+
+    <!-- Location-related strings -->
+    <string name="add_location_reminder">Add location reminder</string>
+    <string name="select_location">Select Location</string>
+    <string name="selected_location">Selected Location</string>
+    <string name="no_location_selected">No location selected</string>
+    <string name="tap_map_to_select">Tap on the map to select a location</string>
+    <string name="use_current_location">Use Current Location</string>
+    <string name="location_selected">Location selected: %1$s</string>
+    <string name="location_permission_required">Location permission is required for this feature</string>
+    <string name="location_permission_denied">Location permission denied</string>
+
+    <!-- Geofencing notifications -->
+    <string name="location_reminder_title">You\'ve arrived!</string>
+    <string name="location_reminder_channel_name">Location Reminders</string>
+    <string name="location_reminder_channel_description">Notifications when you reach memo locations</string>
+
+    <!-- Memo view strings -->
+    <string name="location_reminder">Location Reminder</string>
+    <string name="location_address">Address</string>
+    <string name="coordinates">Coordinates</string>
+    <string name="created_date">Created</string>
+    <string name="location_reminder_info">You\'ll be notified when you reach this location</string>
+    <string name="mark_as_done">Mark as Done</string>
+    <string name="memo_completed">Memo marked as completed</string>
+    <string name="memo_already_done">This memo is already completed</string>
+
+    <!-- Location and Permission Dialog strings -->
+    <string name="unknown_location">Unknown</string>
+    <string name="coordinates_format">Lat: %1$.4f, Lng: %2$.4f</string>
+    
+    <!-- Permission Dialog Titles -->
+    <string name="location_permission_dialog_title">Location Permission Required</string>
+    <string name="background_location_dialog_title">Background Location Access</string>
+    <string name="background_location_needed_title">Background Location Needed</string>
+    <string name="notification_permission_dialog_title">Notification Permission</string>
+    
+    <!-- Permission Dialog Messages -->
+    <string name="location_permission_dialog_message">This app needs location access to create location-based reminders that will notify you when you reach specific places.</string>
+    <string name="background_location_dialog_message">To detect when you reach your memo locations, the app needs access to your location even when the app is closed. Please select \'Allow all the time\' in the next screen.</string>
+    <string name="background_location_needed_message">Background location access is required for location reminders to work when the app is closed. You can enable it in Settings.</string>
+    <string name="notification_permission_dialog_message">Notification access is needed to alert you when you reach your memo locations.</string>
+    <string name="location_permission_snackbar_message">Location permission is required for location reminders</string>
+    
+    <!-- Dialog Button texts -->
+    <string name="grant_permission">Grant Permission</string>
+    <string name="cancel">Cancel</string>
+    <string name="continue_text">Continue</string>
+    <string name="skip">Skip</string>
+    <string name="open_settings">Open Settings</string>
+    <string name="continue_without">Continue Without</string>
+    <string name="settings">Settings</string>
+
+    <!-- Notification Service strings -->
+    <string name="notification_channel_name">📍 Location Reminders</string>
+    <string name="notification_channel_description">Notifications for location-based memo reminders</string>
+    <string name="notification_title_format">🔔 %1$s</string>
+    <string name="notification_location_subtitle">📍 %1$s</string>
+    <string name="notification_big_content_title">🔔 %1$s</string>
+    <string name="notification_summary_text">Tap to view memo details</string>
+    <string name="text_truncated_suffix">...</string>
+
+    <!-- Location Service strings -->
+    <string name="location_permission_not_granted">Location permission not granted</string>
+    <string name="could_not_get_current_location">Could not get current location</string>
+    <string name="resolving_address">Resolving address...</string>
+    <string name="unknown_location_fallback">Unknown location</string>
+
+    <!-- Location Selection UI strings -->
+    <string name="select_location_title">Select Location</string>
+    <string name="selected_location_title">Selected Location</string>
+    <string name="use_this_location">Use This Location</string>
+    <string name="selected_location_marker">Selected Location</string>
+    <string name="back_content_description">Back</string>
+    <string name="address_resolution_failed_fallback">Address unavailable</string>
+
+    <!-- Date format -->
+    <string name="memo_date_format">MMM dd, yyyy \'at\' HH:mm</string>
+
+    <!-- Error messages -->
+    <string name="invalid_memo_id_error">Invalid memo ID in reminder: %1$s</string>
+    <string name="invalid_reminder_id_format_error">Invalid reminder ID format: %1$s</string></resources>

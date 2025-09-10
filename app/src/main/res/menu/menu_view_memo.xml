@@ -1,0 +1,11 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:context="com.sap.codelab.view.detail.ViewMemo">
+    <item
+        android:id="@+id/action_mark_done"
+        android:orderInCategory="1"
+        android:title="@string/mark_as_done"
+        android:icon="@drawable/ic_check"
+        app:showAsAction="always" />
+</menu>
